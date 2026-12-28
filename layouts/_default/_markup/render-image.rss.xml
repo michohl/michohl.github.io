@@ -1,0 +1,9 @@
+{{- $src := .Destination -}}
+{{- with .Page.Resources.GetMatch .Destination -}}
+  {{- $src = .Permalink -}}
+{{- else -}}
+  {{- $src = $src | absURL -}}
+{{- end -}}
+<p class="markdown-image">
+    <img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+</p>

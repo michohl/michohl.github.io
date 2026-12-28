@@ -1,5 +1,6 @@
 theme = 'LoveIt'
 baseURL = 'https://pallid.dev'
+title = 'Pallid Dev'
 
 [module]
   [module.hugoVersion]

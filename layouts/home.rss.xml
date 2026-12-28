@@ -40,6 +40,8 @@
             <url>{{ "favicon.svg" | absURL }}</url>
             <title>{{ .Site.Title }}</title>
             <link>{{ .Site.Home.Permalink }}</link>
+            <width>32</width>
+            <height>32</height>
         </image>
         {{- range partial "function/home-pages.html" . | first (.Site.Params.home.rss | default 10) -}}
             {{- dict "Page" . "Site" .Site | partial "rss/item.html" -}}

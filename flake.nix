@@ -5,11 +5,9 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     flake-utils.url = "github:numtide/flake-utils";
 
-    # LoveIt is a git submodule, and flakes never fetch submodules.
-    # For reproducibility, pin the commit from `git submodule status`:
-    #   url = "github:dillonzq/LoveIt/<commit-sha>";
+    # LoveIt is a hugo theme used on our server
     loveit = {
-      url = "github:dillonzq/LoveIt";
+      url = "github:dillonzq/LoveIt/2cba9763f87a95c7ad8743cc2a9d73d172df3aa7";
       flake = false;
     };
   };
@@ -24,21 +22,13 @@
         # nixpkgs' `hugo` is the extended build, matching the CI workflow.
         hugo = pkgs.hugo;
 
-        # themesDir/LoveIt -> the flake input. Nothing is written into the repo,
-        # so the submodule checkout stays a real directory and `git status` works.
         themesDir = pkgs.runCommand "hugo-themes" { } ''
           mkdir -p $out
           ln -s ${loveit} $out/LoveIt
         '';
 
-        # Use the local submodule checkout if present (normal authoring),
-        # otherwise fall back to the flake-pinned theme.
         hugo-wrapped = pkgs.writeShellScriptBin "hugo" ''
-          if [ -d themes/LoveIt/layouts ]; then
-            exec ${hugo}/bin/hugo "$@"
-          else
-            exec ${hugo}/bin/hugo --themesDir ${themesDir} "$@"
-          fi
+          exec ${hugo}/bin/hugo --themesDir ${themesDir} "$@"
         '';
 
         site = pkgs.stdenvNoCC.mkDerivation {
@@ -50,7 +40,7 @@
 
           buildPhase = ''
             runHook preBuild
-            hugo --themesDir ${themesDir} --minify --gc --cacheDir .hugo_cache --destination public
+            hugo --themesDir ${themesDir} --minify --gc --cacheDir "$(mktemp -d)" --destination public
             runHook postBuild
           '';
 
@@ -76,9 +66,7 @@
 
           shellHook = ''
             echo "hugo $(hugo version | cut -d' ' -f2)"
-            if [ ! -d themes/LoveIt/layouts ]; then
-              echo "themes/LoveIt not checked out — run: git submodule update --init --recursive" >&2
-            fi
+            echo "Run locally with hugo server -D"
           '';
         };
       }

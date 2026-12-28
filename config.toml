@@ -32,6 +32,13 @@ title = 'Pallid Dev'
     name = "About"
     url = "/about/"
     title = ""
+  [[menu.main]]
+    weight = 10
+    identifier = "RSS"
+    url = "/posts/index.xml"
+    pre = '<i class="fas fa-rss"></i>'
+    title = "RSS Feed"
+
 
 [params]
   # site default theme ["auto", "light", "dark"]

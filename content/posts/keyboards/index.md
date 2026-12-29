@@ -176,7 +176,7 @@ Overall, an incredibly solid board and has held up INCREDIBLY considering how mu
 
 ![Code](images/wasd.jpg)
 
-The Code is not a keyboard I have much to say about. I bought it in May 2017 and I"m not even sure what the motivation was at the time. This keyboard's unique features are that it has Cherry MX Green swithces which were very novel and harder to come by at the time. It
+The Code is not a keyboard I have much to say about. I bought it in May 2017 and I'm not even sure what the motivation was at the time. This keyboard's unique features are that it has Cherry MX Green swithces which were very novel and harder to come by at the time. It
 also had blank keycaps which were something I hadn't had on a keyboard yet even though I had been proficient in touch typing for years at this point. Finally the keyboard gave you a choice of what to put on the super keys. I was a few years into my Linux journey at this point
 and felt like it was a great choice for my super key.
 
@@ -186,7 +186,7 @@ I think the customization was a novel concept to me and part of why I bought thi
 
 ![magicforce](images/magicforce.jpg)
 
-There isn't much to say about this keyboard. I bought it off of Amazon very early on in my keyboard journey explicitly because it was dirt cheap ($20) and had the famous Cherry MX Blue switches. THese were very popular on Reddit when I got into keyboards originally however
+There isn't much to say about this keyboard. I bought it off of Amazon very early on in my keyboard journey explicitly because it was dirt cheap ($20) and had the famous Cherry MX Blue switches. These were very popular on Reddit when I got into keyboards originally however
 I couldn't justify buying something "expensive" that might be offensively loud so the cheapness of this board made it a good opportunity to try it out and see what the hype was about.
 
 This was easily the most disappointing keyboard I had ever used and completely disillusioned me for Blue switches. They are too loud and I like to bottom out my keystrokes so these light actuation forces caused me to get fatigued very quickly.

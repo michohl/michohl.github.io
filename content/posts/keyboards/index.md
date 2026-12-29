@@ -161,7 +161,7 @@ I've never actually used this keyboard on a real computer but instead have left 
 
 ![das](images/das.jpg)
 
-The Das Keyboard was my second mechanical keyboard. I was still living with my parents at the time and couldn't afford the keyboard on my own so in November 2014 I sent a link to my mother over email explaining why I thought this was a good keyboard and worth getting.
+The Das Keyboard was my second mechanical keyboard. I was still living with my parents at the time and couldn't afford the keyboard on my own so in November 2014 I sent a link to my mother over email pleading my case for why I thought this was a good keyboard and worthy of her hard earned money.
 
 Of all my "non-luxury" keyboards this is by far my favorite of the bunch. I actually used this keyboard as my daily keyboard at work when I worked in an office from 2019 - 2021. The only reason I stopped using it is because I went to work from home and had the choice to use my
 luxury keyboards which are objectively better. Any time I need to grab and extra keyboard for plugging into something this is the first keyboard I reach for.

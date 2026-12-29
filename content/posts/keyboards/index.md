@@ -33,13 +33,13 @@ have had it in my hands before to touch up some of the solder on a switch or two
 
 This is keyboard is an open source hardware project and can be found at
 https://github.com/pierrechevalier83/ferris. This actually fits a pretty
-similar niche to me as my Corne which I already wasn't using. But what made this 
+similar niche to me as my Corne which I already wasn't using. But what made this
 keyboard so irresistable to me was it's absolutely adorable carrying case that it
 can slide into thanks to it's low profile design.
 
 ![ferris-case](images/ferris-case.jpg)
 
-This thing is so small it's borderline pocketable! 
+This thing is so small it's borderline pocketable!
 
 The switches are Kalih low profile choc blue switches.
 
@@ -120,7 +120,7 @@ of a brass weight in the bottom of the case. This was the keyboard that made me 
 
 For being my favorite keyboard I don't have a lengthy description for it. The short of it is "it works" and has been my daily driver workhorse since the day I built it. The ergonomic layout is a perfect compliment to my natural typing style. All the way down to the
 position of the thumb cluster keys. On the left thumb cluster I always ask people which they think is mapped to be my space bar. Without fail, every person says the largest of the three keys. That's where it was mapped at first when I configured the keyboard. But
-in reality after only a week of use I realized that was the wrong place for the space bar. The space bar is actaully the smallest key on the thumb cluster. I put it there because it lays _perfectly_ where my thumb on my left hand naturally rests.
+in reality after only a week of use I realized that was the wrong place for the space bar. The space bar is actually the smallest key on the thumb cluster. I put it there because it lays _perfectly_ where my thumb on my left hand naturally rests.
 
 This build I ended up using Gateron Brown switches that I lubed myself (over the course of many days of painful tedious work). Browns have always been considered in the community to be a more "basic" switch and not as prestigious as some of the home brewed franken-switches
 people come up with. But throughout all the keyboards I've ever built or bought I've always considered brown switches (Gateron or Cherry) to be simple yet effective. They're easy to come by (default in a lot of builds) and they feel just as good as some of the expensive
@@ -129,7 +129,7 @@ switches I've used.
 The layout is an "Alice" clone but it deviates by putting the three "functional" keys in the top right instead of the top left. I think this was a good choice since that's where my fingers naturally will reach for things like page up and page down.
 
 The only thing that I consider not perfect about this build is the Polycarbonate case. This was an intentional choice I made when I bought the kit to get since I thought it would be the coolest. And I still do think the Polycarbonate look is good I don't think it looks
-great with the brass PCB plate on the inside. I think if I were to build this again I would have picked something more traditional like a white case. I later on saw the KBDFans Mountain keybaord and I don't think I've seen a more aesthetically pleasing keyboard ever since
+great with the brass PCB plate on the inside. I think if I were to build this again I would have picked something more traditional like a white case. I later on saw the KBDFans Mountain keyboard and I don't think I've seen a more aesthetically pleasing keyboard ever since
 and it might have tainted my view on the Maja that I have.
 
 ![Mountain](images/mountain.jpg)

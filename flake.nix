@@ -66,7 +66,7 @@
 
           shellHook = ''
             echo "hugo $(hugo version | cut -d' ' -f2)"
-            echo "Run locally with hugo server -D"
+            echo "Run locally with hugo server -DF"
           '';
         };
       }
